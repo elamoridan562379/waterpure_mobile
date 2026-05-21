@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "355805881559",
+    "project_id": "waterpure-mobile",
+    "storage_bucket": "waterpure-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355805881559:android:e8eaf187f4a1093021bc92",
+        "android_client_info": {
+          "package_name": "com.waterpure.mobile.waterpure_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIKDW2YEfJW4Up_iWk17MvzN6pP6bAPIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
